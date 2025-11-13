@@ -1,0 +1,11 @@
+<nav class="navbar navbar-dark bg-dark px-3">
+  <span class="navbar-brand">Laboratorio</span>
+  <button class="btn btn-outline-light" onclick="logout()">Salir</button>
+</nav>
+
+<script>
+async function logout(){
+  await fetch("/api/auth/logout", { method: "POST" });
+  window.location.href = "login.html";
+}
+</script>
